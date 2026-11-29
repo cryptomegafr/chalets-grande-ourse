@@ -37,6 +37,7 @@ const CONFIG = {
     '2027-01-17', // Réservé : semaine 17 jan → 24 jan
     '2027-01-24', // Réservé : semaine 24 jan → 31 jan
     '2027-01-31', // Réservé : semaine 31 jan → 7 fév
+    '2027-02-21', // Réservé : semaine 21 fév → 28 fév
     '2027-02-28', // Réservé : semaine 28 fév → 7 mar (1-6 mars barrés)
     '2027-03-14', // Réservé : semaine 14 mar → 21 mar
     '2026-08-02', // Réservé : août 2026
